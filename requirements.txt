@@ -1,0 +1,10 @@
+# Actividad evaluativa 1 - Ciencia de Datos II
+# Dependencias directas con versiones fijadas.
+# Python 3.14.0 (.venv local)
+
+pandas==3.0.5
+numpy==2.5.2
+jupyter==1.1.1
+matplotlib==3.11.1
+
+# openpyxl no se instala: el conjunto elegido es CSV, no Excel.

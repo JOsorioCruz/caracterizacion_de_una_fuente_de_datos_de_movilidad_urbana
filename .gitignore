@@ -1,0 +1,37 @@
+# ---------------------------------------------------------------------------
+# Documentos de trabajo por tarea
+# ---------------------------------------------------------------------------
+# Los archivos entregables/tarea-*.md documentan el proceso interno de
+# elaboración: a qué instrucción responde cada paso, su criterio de cierre y su
+# estado. No forman parte de lo que se entrega ni de lo que interesa versionar.
+entregables/tarea-*
+
+# Subproducto intermedio de la exportación a PDF (se regenera con
+# python src/exportar_pdf.py)
+entregables/informe_actividad_1_cdii.html
+
+# ---------------------------------------------------------------------------
+# Entorno y herramientas
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# ---------------------------------------------------------------------------
+# Lo que SÍ se versiona (recordatorio, no reglas)
+# ---------------------------------------------------------------------------
+# entregables/informe_actividad_1_cdii.pdf   -> entregable principal
+# entregables/anexo_exploracion_inicial.ipynb -> anexo de evidencia
+# src/            -> código de perfilado
+# notebooks/      -> notebook de exploración
+# data/raw/       -> conjunto original, sin modificar
